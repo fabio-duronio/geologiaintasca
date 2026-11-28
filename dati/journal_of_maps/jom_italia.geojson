@@ -5086,6 +5086,28 @@
   {
    "type": "Feature",
    "properties": {
+    "Title": "Tectono-stratigraphic link between buried and exposed structural fronts of the Northern Apennines (Italy) through integrated geological mapping",
+    "DOI": "10.1080/17445647.2026.2725639",
+    "URL": "https://doi.org/10.1080/17445647.2026.2725639",
+    "Location": "Pavia (PV)",
+    "Type": "Research Map",
+    "Anno": 2026,
+    "Licenza": "CC BY 4.0",
+    "Precisione": "Comune",
+    "Fonte": "Crossref (metadati); localizzazione manuale (Geologiaintasca)",
+    "Dettagli": "**Luogo:** Pavia (PV)\n**Anno:** 2026\n**Licenza:** CC BY 4.0\n**Posizione:** centroide del comune indicato dal curatore\n[[https://doi.org/10.1080/17445647.2026.2725639|Articolo (DOI)]]"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.1649,
+     45.1978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Title": "New insights on Suretta nappe structure and lithostratigraphy revealed by high-resolution geological survey of Val di Lei (Central Alps, Italy)",
     "DOI": "10.1080/17445647.2026.2751096",
     "URL": "https://doi.org/10.1080/17445647.2026.2751096",
