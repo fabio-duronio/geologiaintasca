@@ -5130,6 +5130,28 @@
   {
    "type": "Feature",
    "properties": {
+    "Title": "Stratigraphic reconstruction of the Po Plain just south of Turin (NW Italy)",
+    "DOI": "10.1080/17445647.2026.2764488",
+    "URL": "https://doi.org/10.1080/17445647.2026.2764488",
+    "Location": "La Loggia (TO)",
+    "Type": "Research Map",
+    "Anno": 2026,
+    "Licenza": "CC BY 4.0",
+    "Precisione": "Comune",
+    "Fonte": "Crossref (metadati); localizzazione manuale (Geologiaintasca)",
+    "Dettagli": "**Luogo:** La Loggia (TO)\n**Anno:** 2026\n**Licenza:** CC BY 4.0\n**Posizione:** centroide del comune indicato dal curatore\n[[https://doi.org/10.1080/17445647.2026.2764488|Articolo (DOI)]]"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.6758,
+     44.9533
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "Title": "Geomorphological Map of the Salento Peninsula (southern Italy)",
     "DOI": "10.1080/jom.2007.9710836",
     "URL": "https://doi.org/10.1080/jom.2007.9710836",
